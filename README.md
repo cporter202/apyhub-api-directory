@@ -1,14 +1,39 @@
+[![ApyHub API Directory](assets/hero.webp)](https://apyhub.com?fpr=chris-2f0318)
+
+<div align="center">
+
 # ApyHub API Directory
 
-**200 certified utility APIs from [ApyHub](https://apyhub.com?fpr=chris-2f0318) for AI, files, data extraction, validation, SEO, HR, marketing, and application utilities. One subscription, MCP-ready, free tier with no card.**
+**200 certified utility APIs from [ApyHub](https://apyhub.com?fpr=chris-2f0318) for AI, files, data extraction, validation, SEO, HR, marketing, and application utilities.**
 
-[![APIs](https://img.shields.io/badge/APIs-200-blue?style=for-the-badge)](https://apyhub.com?fpr=chris-2f0318) [![Categories](https://img.shields.io/badge/Categories-11-green?style=for-the-badge)](#api-categories) [![Affiliate](https://img.shields.io/badge/Links-Affiliate--tagged-22c55e?style=for-the-badge)](https://apyhub.com?fpr=chris-2f0318)
+One subscription. MCP-ready. Free tier, no card required.
+
+[![APIs](https://img.shields.io/badge/APIs-200-blue?style=for-the-badge)](https://apyhub.com?fpr=chris-2f0318) [![Categories](https://img.shields.io/badge/Categories-11-green?style=for-the-badge)](#api-categories) [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](./LICENSE) [![MCP-ready](https://img.shields.io/badge/MCP-ready-purple?style=for-the-badge)](https://apyhub.com?fpr=chris-2f0318)
+
+</div>
+
+| At a glance | |
+|---|---|
+| **APIs** | **200** certified utility APIs |
+| **Categories** | **11** — AI, files, data extraction, validation, SEO, HR, marketing, and more |
+| **Access** | One subscription, MCP-ready |
+| **Try it** | Free tier, no card required |
+
+## Contents
+
+- [How it works](#how-it-works)
+- [API Categories](#api-categories)
+  - [Artificial Intelligence](#artificial-intelligence) · [Data Extraction](#data-extraction) · [Data Validation](#data-validation) · [E-commerce Quick Tools](#e-commerce-quick-tools) · [File Conversion](#file-conversion) · [File Manipulation](#file-manipulation) · [File Security](#file-security) · [Image Processing](#image-processing) · [SEO](#seo) · [Smart Generation](#smart-generation) · [Standard Data](#standard-data)
+- [Notes](#notes)
+- [License](#license)
 
 ## 🚀 How it works
 
-1. **Browse the directory below** and pick the API you need (200 APIs across 11 categories).
-2. **Open it on ApyHub** at [https://apyhub.com?fpr=chris-2f0318](https://apyhub.com?fpr=chris-2f0318) and try it free, no card required.
+1. **Browse the directory below** and pick the API you need — 200 APIs across 11 categories.
+2. **Open it on ApyHub** at [apyhub.com](https://apyhub.com?fpr=chris-2f0318) and try it free, no card required.
 3. **Call it** with one subscription. Every API is MCP-ready, so AI agents can discover and call it directly.
+
+> **Tip:** start with the category table below — it jumps straight to the APIs for the job you are doing.
 
 ## ⭐ Star this repo
 
@@ -292,7 +317,7 @@ The full ApyHub utility catalog: **200 APIs** in **11 categories**.
 - Source: Google Sheet snapshot 2026-11-27. 200 unique APIs (204 sheet rows, 4 exact duplicates removed: `ai-image-detect-landmark`, `ai-video-detect-brand`, and `ai-document-extract-table` x2).
 - Live check 2026-11-27: 199 of 200 links return HTTP 200 on apyhub.com. The old `/utility/` URLs redirect to new `/apyhub/service/` pages and the affiliate tag survives the redirect. 1 link returns 404: Extract Product Information API (`chisleroff-extract-product-information-api`). It is kept here because the sheet is the source of truth; drop it if ApyHub confirms it is gone.
 - The live ApyHub site has grown past this 200-API utility snapshot (new kits and provider pages). This repo lists exactly the sheet's 200 APIs, per the owner's direction, not the whole current site.
-- Affiliate disclosure: links to apyhub.com in this repo include the tag `?fpr=chris-2f0318`. The repo owner may earn a commission if you sign up through them, at no extra cost to you.
+- Affiliate disclosure: links to apyhub.com in this repo are affiliate links. The repo owner may earn a commission if you sign up through them, at no extra cost to you.
 
 ## 📄 License
 
