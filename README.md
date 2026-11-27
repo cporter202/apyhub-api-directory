@@ -1,4 +1,4 @@
-[![ApyHub API Directory](assets/hero.webp)](https://apyhub.com?fpr=chris-2f0318)
+[![ApyHub API Directory](assets/hero.svg)](https://apyhub.com?fpr=chris-2f0318)
 
 <div align="center">
 
